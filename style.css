@@ -56,19 +56,19 @@ a {
     min-height: 112px;
     padding: 22px 24px;
     display: flex;
-    align-items: center;
+    align-items:center;
     gap: 28px;
 }
 
 .brand {
     display: flex;
-    align-items: center;
+    align-items:center;
     gap: 10px;
     
 }
 
 .brand-mark {
-    display: grid;
+    display:grid;
     place-items: center;
     width: 48px;
     height: 36px;

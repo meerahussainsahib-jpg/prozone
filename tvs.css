@@ -1,0 +1,50 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--red:#d71920;--dark:#171717;--muted:#777}
+body{font-family:Arial,Helvetica,sans-serif;color:#222;background:#fff}
+a{text-decoration:none;color:inherit}
+.topbar{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{font-size:30px;font-weight:900;font-style:italic;letter-spacing:-1.5px;color:var(--red);white-space:nowrap}
+.brand span{font-size:12px;letter-spacing:2px;color:#222;display:block;font-style:normal;margin-top:-3px}
+.search{display:flex;width:min(430px,40%);height:40px;border:1px solid #ddd}
+.search input{border:0;outline:0;padding:0 13px;flex:1;min-width:0;font-size:13px}
+.search button{width:44px;border:0;background:var(--red);color:#fff;font-size:25px;cursor:pointer}
+.top-links{display:flex;gap:20px;font-size:12px;color:#555}
+.navbar{height:48px;background:#171717;display:flex;justify-content:center;align-items:center;gap:48px;color:#fff;font-size:12px;font-weight:bold;letter-spacing:.6px}
+.navbar a:hover,.top-links a:hover{color:var(--red)}
+.hero{min-height:300px;background:linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.25)),url('images/tvs-banner.jpg') center/cover no-repeat,#333;display:flex;align-items:center;padding:45px 9%;color:#fff}
+.eyebrow{font-size:11px;font-weight:bold;letter-spacing:3px;color:var(--red);margin-bottom:12px}
+.hero h1{font-size:42px;letter-spacing:1px;margin-bottom:12px}
+.hero p:not(.eyebrow){font-size:15px;color:#eee;margin-bottom:25px}
+.hero-btn{display:inline-block;background:var(--red);color:#fff;padding:13px 23px;font-size:11px;font-weight:bold;letter-spacing:1px}
+.container{max-width:1240px;margin:auto;padding:55px 28px 48px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}
+.section-heading h2{font-size:27px;letter-spacing:.5px}
+.section-heading select{padding:10px 12px;border:1px solid #ddd;background:#fff;color:#555}
+.bike-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.bike-card{border:1px solid #e8e8e8;background:#fff;transition:transform .2s,box-shadow .2s;min-width:0}
+.bike-card:hover{transform:translateY(-4px);box-shadow:0 8px 22px #00000012}
+.bike-image{height:175px;background:#f7f7f7;display:flex;align-items:center;justify-content:center;padding:12px}
+.bike-image img{width:100%;height:100%;object-fit:contain}
+.bike-info{padding:16px 14px 18px}
+.category{font-size:9px;letter-spacing:1.5px;color:var(--red);font-weight:bold;margin-bottom:8px}
+.bike-info h3{font-size:16px;margin-bottom:9px;min-height:19px}
+.price{font-size:13px;color:#555;margin-bottom:17px}
+.bike-info a{font-size:10px;font-weight:bold;letter-spacing:.7px;color:var(--red)}
+.disclaimer{font-size:11px;color:#888;margin-top:20px}
+.newsletter{text-align:center;background:#f3f3f3;padding:42px 20px}
+.newsletter h2{font-size:22px;margin-bottom:9px}
+.newsletter p{font-size:13px;color:#666;margin-bottom:20px}
+.newsletter form{display:flex;max-width:440px;margin:auto;height:42px}
+.newsletter input{flex:1;min-width:0;border:1px solid #ddd;padding:0 13px;outline:0}
+.newsletter button{border:0;background:var(--red);color:#fff;padding:0 18px;font-size:10px;font-weight:bold;letter-spacing:.7px}
+footer{background:#171717;color:#ddd;padding:40px 7% 0}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:35px;padding-bottom:35px}
+.footer-brand{display:inline-block;margin-bottom:15px}
+.footer-inner p{font-size:12px;color:#aaa}
+.footer-inner h4{font-size:11px;color:#fff;letter-spacing:1px;margin-bottom:16px}
+.footer-inner div>a:not(.brand){display:block;font-size:12px;color:#aaa;margin:10px 0}
+.social{font-size:20px!important}
+.copyright{border-top:1px solid #333;text-align:center;padding:17px;font-size:11px;color:#888}
+@media(max-width:1000px){.bike-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.navbar{gap:24px}.topbar{padding:0 3%}}
+@media(max-width:650px){.topbar{height:auto;padding:18px;flex-wrap:wrap}.brand{font-size:25px}.search{order:3;width:100%}.top-links{gap:12px;font-size:11px}.navbar{height:auto;padding:15px;gap:15px;flex-wrap:wrap;font-size:10px}.hero{min-height:240px;padding:35px 7%}.hero h1{font-size:30px}.container{padding:38px 15px}.bike-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.bike-image{height:140px}.section-heading h2{font-size:21px}.section-heading select{max-width:125px;font-size:10px}.footer-inner{grid-template-columns:1fr 1fr}.newsletter form{max-width:100%}}
+@media(max-width:380px){.bike-grid{grid-template-columns:1fr}.bike-image{height:190px}}
